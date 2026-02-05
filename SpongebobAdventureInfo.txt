@@ -1,0 +1,123 @@
+
+
+# this is B choices
+if (b == "kick"):
+    print("\nSpongebob's nose breaks in and he lets out a screech. Suddenly all the fish around you turn into mega titan monsters.")
+    c = input("Spongebob's dazed nows your chance to finish this? (roundhouse kick) (bubblebass special) (patrick cut) (sandy cheeks): ")
+
+if (b == "punch"):
+    print("\n")
+    
+
+if (b == "pray"):
+    print("\nThere is no God in this world idiot. Spongebob slices your head off when you pray.")
+    death_screen("It ends there. No one to save the poor helpless fish.")
+
+# this is C choices
+
+if (c == "sandy cheeks"):
+    print("Ew. You're so disgusting that Spongebob is blinded by it. You use this chance to escape. Not without the titans slightly judging you.")
+    d = input("What will you do now you disgusting freak? (cry) (flirt) (rock): ")
+
+if (c == "bubblebass special"):
+    d = input("The pickles make him drop to the ground shaking with PTSD. You see a sword. Or you could be badass and try to beat him to death instead? (sword) (punch): ")
+
+if (c == "patrick cut"):
+    print("Midway into the cut a titan chomps down on you. Breaking your bones in all sorts of places.\n turns out the patrick cut is extremely slow.")
+    death_screen("Wait doesn't spongebob know karate?")
+
+if (c == "roundhouse kick"):
+    print("It was super sick. But... Spongebob dodges it and kicks you in the balls. You fall to your knees and die of embarassment.")
+    death_screen("oof.")
+
+punch: "\nYou hit Spongebob in the eye and then the stomach. You jump him screaming. YEAH AND GIMME THAT HAT. THEM SHOES LOOK MAD NICE BOY. Spongebob opens his mouth to scream. (cover mouth) (punch teeth in): "
+    cover mouth: When you smack your hand on his mouth it prevents his scream. However, he bites down injuring your palm. He pulls out his knife and tries to stab you. How will you dodge? (left) (right) (up) (down): 
+        up: Why the fuck did you jump? He stabs your stomach causing you to fall letting him repeatling stab you to death. One fish caught it on video and now its a meme.
+        down: You duck just enough that his knife sinks into your neck. It seems like you didn't know you had to squat down fully. Huh.
+        left: You dodge left and then do a swing kick breaking spongebobs back rending him unconsious. However a band of fish knights come to his aid. Considering you don't have a weapon this could get ugly. (deception) (UwU):
+            deception: You throw out a clone of yourself and go invisible. You take spongebob and sneak past toward the krusty krab. No one seems to be there. You tie him up. This is your chance to finish this. (turn in) (farm):
+                farm: You repeatingly kill spongebob over and over to get his special legendary. You seem to know the ancient art of the vault hunter. You get his old reliable net. Then you sell it and buy a house in the bikini bottom. Living out your days and marry Sandy. Dam you stole his girl too? Oh shit and your million dollar business idea worked out. This is by far the best ending.
+                turn in: You sell Spongebob to miss puff. For some reason she wanted him? You never hear from him again. Job is done and you get paid handsomely. 
+            UwU: Uh okay.. You moan like a cat girl and the fish look confused. The ground begins to shake as you see a fat discord mod on the horizon. He snatches you up and makes you his wife. Was this the ending you wanted?
+        right: You dodge to the right and break spongebobs ankles. He gets mad and challenges you to a basketball match (accept) (decline):
+            accept: oooo everyone gathers around and the match begins with spongebob going for a lay up. He trips on his shoes and eats shit. Bro shouldn't have gone for the lay up. You grab the ball. (shoot) (style):
+                shoot: You make the shot and then see in the corner of your eye. Oh fuck. Its double rim. The ball bounces off hitting you in the face hard. You die from embarassement.
+                style: You turn around and throw the ball backwards. It somehow lands in and the crowd goes wild. Spongebob loses his loyal followers and power leaving him poor. He soon dies on the streets while you become the new leader. Wow how nice!
+            decline: Everyone around you boos and you lose a ton of aura. Even when you do manage to chase and kill spongebob no one hails you as a hero. They just write that Chad the cool kid killed him. Then they give him all the glory. Ouch.
+    punch teeth in: DAMN YOUR STRONG. You smash his teeth in making him gag and struggle. You let out your inner demons beating him to a pulp. Swinging and swinging. He puts his hands in your eyes blinding you. (break his arms) (curve stomp): 
+        break his arms: You grab his arms as he screams and snap them off with only your fingers. Gaining your sight back he screams pinned down. (finish the job) (take pitty):
+            finish the job: You keep beating the sponge until the sounds stop coming. Wow you are a savage. The fish are freed from there slavery and cheer you on. You become the new king. No one crosses you again...
+            take pitty: I'm suprised to be honest. Strangely a short jacket wearing skeleton in the distance grins and disappears. Whatever that means. But when you look back spongebob is gone. A note and phone on the ground. It says: I'll skin you alive when I find you again watch you back.. (Call a friend) (Gear up):
+                call a friend: You call patrick on his phone. He answers whispering to meet him in rock house. He sounds super sick. When you run over he opens the door looking red and pale. You ask him what could you do about spongebob. He hushes you and hurries you inside the rock. (what happened to you) (murder him): 
+                    What happened to you: He explains Spongebob enslaved everyone and now forces Patrick to write sick propaganda with his mayo instrument. Spongebob was elected mayor 5 years ago and went rampant with power. He then slowly tore down safety net laws and made himself king. He urges you to stop him. Take a krabby patty to lure him out. Then push him onto one of the fishing hooks that pull fish to the heavens. (yes sir):
+                        yes sir: It's night and you set the krabby trap. Your in the land of hooks where fishermen try to reel in innocent fish. Hooks lay hovering above the sand. You see a square figure and some fish. The fish turn there back while he moves in. This is your chance.. (push him) (snitch):
+                            push him: You push spongebob into the hook and he vanishes into the sky. The fish guards turn in shock. Luckily they hated him too and they act like they didn't see anything. You finished your mission and live out your days free with opportunity.
+                            snitch: You walk up and tell spongebob about patricks betrayal. You feel like 6ix9ine. Your made wealthy beyond your wildest dreams and have a kushy position in the corrupt government. Patrick screams traitor as hes executed. You are later assassinated by a revolutionary group. Guess being a rat didn't work out huh?
+                    Murder him: You listen to the voices in your head and beat patrick to death. Why would you do such a cruel thing? Strangely you feel more powerful. A thrist was unlocked and now you want more! (murder more fish) (post this on youtube): 
+                        murder more fish: You grab a kitchen knife from patricks home and go around murdering fish gaining power. You slowly feel your body distorting. Once you look in the mirror you realize you look like a monster. Strangely you see that same skeleton. Huh? Maybe you should walk up to him. (bad time) (run): 
+                            bad time: The skeleton tells you he thought you were different. He makes fun of you and tries to kill you. Luckily you reset each of your 100,000 deaths. Finally landing a hit gaining immense power. (murder more): 
+                                murder more: You cut down any living thing you see. Fish run and hide. Scream and cry. But you keep killing. You feel unstoppable. Until... No one came. You search and search and find spongebob savaging for food. He sees you and screams. He turns to run and trips on a rock. The horror in his- (step closer):
+                                    step closer: You step closer and truly see the fear in his eyes. He tries to fight back and throw a punch. But you grab and snap his arm off. He crawls away but you get closer. (win): 
+                                        win: You plunge your knife down into him and feed on his essence. You won! But at what cost? Everyones dead and your lonely. I guess maybe theres more exp on the surface =)
+                            run: You feel every bone in your body snap and your thrown around with some sort of telekinesis. You had a bad time anyway. Get Dunked on?
+                        post this on youtube: Okay strange choices. You post this on youtube which backfires terribly. The fish see you as a monster which leads to spongebob rallying support to execute you. The fish guard show up 10 minutes later and place you underarrest. Spongebob enraged at his best friends death tortures you infront of the fish and makes an example out of you..
+                gear up: You ransack spongebobs house and wow. Its messy. You strangely see an Indian boy in the house named Akhil. He tells you to scram hes busy doing leetcode. Not before taking 40 minutes to get around to opening the door. Even though he said it would take 5. How rude. But you do find a cool golden sword and some knights armor. You wear it feeling ready to find that evil sponge. (explore) (sit down):
+                    explore: You search the bikini bottom helping fish as you walk around. You see a bunker with some fish guarding it. You investigate and the fish attack with there swords. You pull out your new golden sword earning tons of aura and cut them down with ease. Entering inside you find a locked door. (break it down) (find the key): 
+                        break it down: As you try to smash the door down you hear two gunshots come from inside the room. After you finally smash it down. You find spongebob and sandy out cold on the floor with the pistol in spongebobs hand. I guess you won? 
+                        find key: You sneak around and find the key. Opening the door quickly you hit spongebob in the face pushing him to the ground knocking his head on the stone floor. He's out cold. Sandy runs for her life seemingly forced to be with the sponge. You drag him into the town square where you either kill him with his own sword. Or let the oppressed fish do it. (you) (crowd): 
+                            you: Spongebob wakes up in chains with fish surronding him. He screams for help using his famous show as an example on why he should be let free. But the people don't fall for it. They scream KILL HIM! TYRANT! OFF WITH HIS HEAD! OFF WITH HIS HEAD! OFF WITH HIS HEAD! With one swing the sponges head flies to the floor ending his reign of terror.
+                            crowd: Spongebob wakes up and looks around. The crowd smiling with all types of weapons. He pleads trying to pin the blame on anyone but himself. You whisle as the sea people take revenge. Now being awarded a hero and getting a 1% discount at the krusty krab. Life feels good!
+                    sit down: Wait what? You have a serial sponge after you and you decide to sit and chill? Is this part of your grand plan? (nah just sittin): 
+                        nah just sittin: Okay I don't think you realize how serious the situation is? This dude enslaved the whole ocean? He murders for fun? YOU DOUBLE CROSSED HIM! DO SOMETHING! (Stop ruining my flow bruh): 
+                            Stop ruining my flow bruh: WHAT DO YOU MEAN? BRO! IM TRYNA SAVE YOUR LIFE! DO SOMETHING DUMBASS! (go away): 
+                                go away: Fine have it your way. You sink into the couch for so long you turn into dust. Leaving the serial sponge to abuse the fish people forever. dick.
+        curve stomp: When your about to stomp him with your shoe he grabs your leg and throws you into a bolder. Now if you were an anime character you woulda lived. But your not so you flat out died.
+
+
+
+
+
+
+sword: Good Choice. His skins mushy, eyes red, teeth yellow and chipped, hands on ears he screeches as your sword comes down. The titans closing in you decide to flee. But to where though? (Graveyard) (Krusty Krab) (Rock Bottom): 
+
+    Grave yard: Wait Seriously? You picked the Graveyard? Uh. Well. As you arrive night falls and its pitch black. Everything seems okay till you hear footsteps. Before you know it a cold knife slides across your neck ending your life.
+
+    Krusty Krab: You arrive at the famous resturant of Eugene Krabs. The building broken and decaying. Searching the rubble you find a fractured crab claw and a broken safe. (Search Further) (Chum Bucket):
+        search further: You keep searching for anything of value. Thats when you find the krabby patty formula. Its surpising this was left out in the open. This gives you an idea. (sell it to Plankton):
+            sell it to Plankton: You walk to the chum bucket and get passed the laser. Plankton eagerly wants the formula and you sell it for a ton of cash. Now with this cash you have some options. (hitman) (move):
+                hitman: You pay a band of hitman to assassinated spongebob. After waiting 2 long weeks you see on the news spongebob has passed away in a car crash. Ironic. This lets you move in and buy all the land he owned. You don't really care about the people. You're just rich now. So thats sweet. Time to price gouge your tenants.
+                move: You move away from the bikini bottom with your new found wealth. Good choice! Why should you deal with the corruption when your rich! You live out your days in sandy glutch and make a good successful business. Start a family and become famous. 
+        chum bucket: As you walk to the chum bucket you are shot by a death laser. It seems Plankton doesn't like visiters.
+
+    Rock Bottom: Okay this was the worst choice. But you press on this extremely dark place. Not another fish in sight. Theres gotta be something around here? Wait! You see something shining in the rubble of a house. (reach for it) (Nah)
+        Reach for it: You find an engraved revolver. It reads Sam.co on the side? Bullets look odd but it could kill spongebob. You find a note that reads WHATEVER YOU DO DONT SHOOT THIS GUN PLEASE! (Find Spongebob) (Destroy Gun): 
+            Find Spongebob: You head back to his pineapple house. You find him on a throne with titans praying. He doesn't notice you. Maybe this is you're chance to get the jump on him? (sneak) (guns blazing): 
+                Sneak: Good choice. The revolver would be too loud anyway. You sneak around the throne around to the back of his pineapple. East of you squidwards yard. It looks... So ugly bro im ngl. SQUIDWARD SUCKED AT ART. You come across a rusty pipe. You decide to sneak closer to spongebob. But before you can raise your pipe a titan sees you. (throw the pipe) (act like a titan):
+                    throw pipe: You throw the pipe at the titan and it hits him square in the nose. The metal bang echos and the titans rush to eat your flesh. Ripping you apart as Spongebob smirking does his iconic laugh.
+                    act like titan: It's the worst attempt ever yet you pull it off. The titan looks the other way. You raise the pipe and knock spongebob out cold dragging him away from the other titans on guard. You drag Spongebob into his pineapple and murder him. YOU WIN! Gaining 100xp or whatever.
+                Guns Blazing: You decide to shoot the revolver at him straight away like a badass! OMG WAIT AHHH WHATS HAPPENING A BLACK SPHERE APPEARED. THE TITANS GETTING SUCKED INTO IT. YOU FEEL YOURSELF GETTING SUCKED IN. You're erased from existence...
+            Destroy Gun: You grab a rock and try to smash the revolver into pieces. It causes a world ending explosion extincting everything in the universe. Good job bro...
+
+        Nah: Wait what? But i'm giving you the obvious choice! Just pick up the shiny item! (Nope)
+            Nope: SERIOUSLY? IS THIS A JOKE? PICK UP THE ITEM! (No)
+                No: Are you just ragebaiting me? Seriously? (What Nooo)
+                    What Nooo: Youre dick shrinks 900% and you die instantly.
+
+Maybe: [
+    "March 15, 2000. I was supposed to be watching the machine.",
+    "It was only for a second. When I looked back... Mr. Krabs was gone.",
+    "I was in jail the following morning. Muffled words that sounded like murderer, sicko, and monster.",
+    "The court ruled I was innocent. No one cheered. No one clapped.",
+    "No one looked at me. Sandy wouldn’t answer her phone.",
+    "Squidward stopped answering his door.",
+    "Patrick avoids me when I call his name.",
+    "The Krusty Krab never opened again...",
+    "I became a ghost. A stain in their memories. I was innocent. I did nothing wrong.",
+    "And then… someone broke into my house. Gary was missing.",
+    "They took everything from me. They truly think I’m a monster.",
+    "I stood at the top of a building. Something pulling me to let go.",
+    "But then I got an idea. If I controlled everything, they couldn’t take from me anymore.",
+    "I could clear my name. Make them like me. Control their every move. Get Sandy back. Get revenge for Gary.",
+    "If I could just become mayor.",
+    "Maybe then… I’d finally be free."
+]
